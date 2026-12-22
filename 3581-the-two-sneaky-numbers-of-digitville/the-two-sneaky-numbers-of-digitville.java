@@ -1,4 +1,4 @@
-// VARUN NAEHA
+
        
 class Solution {
     public int[] getSneakyNumbers(int[] nums) {
